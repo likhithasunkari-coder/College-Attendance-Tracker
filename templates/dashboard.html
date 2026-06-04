@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard - College Attendance Tracker</title>
+<link rel="stylesheet" href="../static/styles.css" />
+</head>
+<body>
+<nav>
+<div class="container nav-container">
+<a href="index.html" class="nav-logo">
+<div class="nav-logo-icon">📚</div>
+<span class="nav-logo-text">Attendance Tracker</span>
+</a>
+<div class="nav-items">
+<a href="index.html" class="nav-link">
+<span>Home</span>
+</a>
+<a href="dashboard.html" class="nav-link active">
+<span>Dashboard</span>
+</a>
+<a href="calendar-view.html" class="nav-link">
+<span>Calendar</span>
+</a>
+<a href="settings.html" class="nav-link">
+<span>Settings</span>
+</a>
+</div>
+</div>
+</nav>
+</header>
+<main class="container py-8">
+<!-- Overall Attendance Card -->
+<div class="card mb-8" style="border-color: hsl(var(--primary) / 0.2); 
+background: linear-gradient(135deg, hsl(var(--primary) / 0.05) 0%, hsl(var(--accent) / 
+0.05) 100%);">
+<div class="card-header">
+<h2 class="card-title flex items-center gap-2">
+📈 Overall Attendance
+</h2>
+</div>
+<div class="card-content space-y-4">
+<div>
+<div class="flex justify-between text-sm mb-2">
+<span class="text-muted-foreground">Attendance</span>
+<span class="font-semibold text-success">92%</span>
+</div>
+<div class="progress">
+<div class="progress-bar progress-bar-success" style="width: 
+92%;"></div>
+</div>
+</div>
+<div class="flex justify-between text-sm text-muted-foreground">
+<span>Present: 23</span>
+<span>Total: 25</span>
+</div>
+</div>
+</div>
+</a>
+<a href="subject-details.html" class="subject-card" style="border-left-color: 
+#10b981;">
+<div class="card">
+<div class="card-header">
+<h3 class="card-title flex items-center justify-between">
+<span>Physics</span>
+<span style="width: 0.75rem; height: 0.75rem; border-radius: 9999px; 
+background-color: #10b981;"></span>
+</h3>
+</div>
+<div class="card-content space-y-4">
+<div>
+<div class="flex justify-between text-sm mb-2">
+<span class="text-muted-foreground">Attendance</span>
+<span class="font-semibold text-warning">68%</span>
+</div>
+<div class="progress">
+<div class="progress-bar progress-bar-warning" style="width: 
+68%;"></div>
+</div>
+</div>
+<div class="flex justify-between text-sm text-muted-foreground">
+<span>Present: 17</span>
+<span>Total: 25</span>
+</div>
+</div>
+</div>
+</a>
+<a href="subject-details.html" class="subject-card" style="border-left-color: 
+#f59e0b;">
+<div class="card">
+<div class="card-header">
+<h3 class="card-title flex items-center justify-between">
+<span>Chemistry</span>
+<span style="width: 0.75rem; height: 0.75rem; border-radius: 9999px; 
+background-color: #f59e0b;"></span>
+</h3>
+</div>
+<div class="card-content space-y-4">
+<div>
+<div class="flex justify-between text-sm mb-2">
+<span class="text-muted-foreground">Attendance</span>
+<span class="font-semibold text-success">88%</span>
+</div>
+<div class="progress">
+<div class="progress-bar progress-bar-success" style="width: 
+88%;"></div>
+</div>
+</div>
+<div class="flex justify-between text-sm text-muted-foreground">
+<span>Present: 22</span>
+<span>Total: 25</span>
+</div>
+</div>
+</div>
